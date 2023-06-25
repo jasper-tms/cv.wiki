@@ -183,3 +183,10 @@ Washington University in St. Louis, MO
 - Awarded 3 days of imaging time at The European Synchrotron (2017)
 - National Merit Scholarship (2011 – 2015)
 - Summer Research Grant from the Chicago Center for Systems Biology (2014)
+
+## Involvement
+- Harvard University Table Tennis Club – Coach (2016 – 2022)
+- Harvard Graduate Program in Neuroscience – Interview Weekend Lead Organizer (2017)
+- Washington University Table Tennis Club – President & Coach (2012 – 2015)
+- Washington University Math Club – Member (2013 – 2015)
+- Washington University Representation Project (Feminism Club) – Member (2014 – 2015)
