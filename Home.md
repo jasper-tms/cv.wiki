@@ -41,18 +41,21 @@ Postdoctoral fellow at [EPFL](https://epfl.ch/) in the [Neuroengineering Laborat
 
 **\*** indicates co-first authorship
 
-### “Functional architecture of neural circuits for leg proprioception in Drosophila”
+### “Functional architecture of neural circuits for leg proprioception in _Drosophila_”
 - C. Chen, S. Agrawal, B. Mark, A. Mamiya, A. Sustar, _J. S. Phelps_, W.-C. A. Lee, B. J. Dickson, G. M. Card, J. C. Tuthill
 - Current Biology (2021)
 - https://www.cell.com/current-biology/fulltext/S0960-9822(21)01275-6
-### “Reconstruction of motor control circuits in adult Drosophila using automated transmission electron microscopy”
+
+### “Reconstruction of motor control circuits in adult _Drosophila_ using automated transmission electron microscopy”
 - _J. S. Phelps*_, D. G. C. Hildebrand*, B. J. Graham*, A. T. Kuan, L. A. Thomas, T. M. Nguyen, J. Buhmann, A. W. Azevedo, A. Sustar, S. Agrawal, M. Liu, B. L. Shanny, J. Funke, J. C. Tuthill, W.-C. A. Lee
 - Cell (2021)
 - https://www.cell.com/cell/fulltext/S0092-8674(20)31683-4
+
 ### "Dense neuronal reconstruction through X-ray holographic nano-tomography"
 - A. T. Kuan*, _J. S. Phelps*_, L. A. Thomas, T. M. Nguyen, J. Han, C.-L. Chen, A. W. Azevedo, J. C. Tuthill, J. Funke, P. Cloetens, A. Pacureanu, W.-C. A. Lee
 - Nature Neuroscience (2020)
 - https://www.nature.com/articles/s41593-020-0704-9
+
 ### “Sensory experience shapes developing synapses through TWEAK-Fn14 cytokine signaling”
 - L. Cheadle, S. Rivera, _J. S. Phelps_, K. A. Ennis, B. Stevens, L. C. Burkly, W.-C. A. Lee, M. E. Greenberg
 - Neuron (2020)
@@ -61,6 +64,15 @@ Postdoctoral fellow at [EPFL](https://epfl.ch/) in the [Neuroengineering Laborat
 
 ## Preprints
 
+### "Tools for comprehensive reconstruction and analysis of _Drosophila_ motor circuits"
+- A. W. Azevedo*, E. Lesser*, B. Mark*, _J. S. Phelps*_, L. Elabbady, S. Kuroda, A. E. Sustar, A. J. Moussa, A. Kandelwal, C. J. Dallmann, S. Agrawal, S.-Y. J. Lee, B. G. Pratt, A. Cook, K. Skutt-Kakari, S. Gerhard, R. Lu, N. Kemnitz, K. Lee, A. Halageri, M. Castro, D. Ih, J. Gager, M. Tammam, S. Dorkenwald, F. C. Collman, C. M. Schneider-Mizell, D. Brittain, C. S. Jordan, M. H. Dickinson, A. Pacureanu, H. S. Seung, T. Macrina, W.-C. A. Lee, J. C. Tuthill
+- bioRxiv (2022)
+- https://www.biorxiv.org/content/10.1101/2022.12.15.520299
+
+### "Synaptic architecture of leg and wing motor control networks in _Drosophila_"
+- E. Lesser*, A. W. Azevedo*, _J. S. Phelps*_, L. Elabbady, A. P. Cook, B. Mark, S. Kuroda, A. E. Sustar, A. J. Moussa, C. J. Dallmann, S. Agrawal, S.-Y. J. Lee, B. G. Pratt,  K. Skutt-Kakari, S. Gerhard, R. Lu, N. Kemnitz, K. Lee, A. Halageri, M. Castro, D. Ih, J. Gager, M. Tammam, S. Dorkenwald, F. C. Collman, C. M. Schneider-Mizell, D. Brittain, C. S. Jordan, H. S. Seung, T. Macrina, M. H. Dickinson, W.-C. A. Lee, J. C. Tuthill
+- bioRxiv (2023)
+- https://www.biorxiv.org/content/10.1101/2023.05.30.542725
 
 ## Research experience
 
