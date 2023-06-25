@@ -141,3 +141,31 @@ Kelvyn Park High School, Chicago, IL
 Washington University in St. Louis, MO
 - Organized and led review sessions for groups of 2 to 15 students in 6 different math subjects.
 - Hired as a 1-on-1 math tutor by 4 different students.
+
+
+## Presentations
+
+### Oral presentation at _Neurobiology of Drosophila_ conference (2021)
+- “A seventeen lab collaboration to reconstruct the connectome of the adult Drosophila ventral nerve cord”
+- J. S. Phelps et al.
+- Virtual conference at Cold Spring Harbor Laboratory, October 2021
+
+### Poster presentation at _Max Plank / HHMI Connectomics_ conference (2019)
+-“Reconstruction of motor control circuits in adult Drosophila using automated transmission electron microscopy”
+- J. S. Phelps, L. A. Thomas, W.-C. A. Lee
+- Berlin, Germany, April 2019
+
+### Poster presentation at _Neural Circuits of the Insect Ventral Nerve Cord_ conference (2018)
+- “Toward connectomic analysis of sensorimotor circuitry in the adult Drosophila ventral nerve cord”
+- J. S. Phelps, W.-C. A. Lee
+- Janelia Research Campus, Ashburn, VA, April 2018
+
+### Oral presentation at _Conte Center for Computational Neuropsychiatric Genomics_ REU Symposium (2014)
+- “Production of novel C. elegans strains to investigate hsf-1 functions; Analysis of autism-linked proteins using aggregation propensity calculations”
+- J. S. Phelps, L. Chauve, R. Morimoto
+- The University of Chicago, Illinois, August 2014.
+
+### Poster presentation at Imaging Without Boundaries Conference (2010)
+- “Novel ImageJ plugins for quantitative image analysis”
+- J. S. Phelps, J. Jacobs, J. Leigh, N. Sobh, U. Ravioli, G. Popescu
+- University of Illinois at Urbana-Champaign, Illinois, October 2010
