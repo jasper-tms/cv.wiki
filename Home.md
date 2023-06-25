@@ -6,7 +6,7 @@
 - Current address: Lausanne, Switzerland
 
 ## Current employment
-Postdoctoral fellow at [EPFL](https://epfl.ch/) in the [Neuroengineering Laboratory](https://www.epfl.ch/labs/ramdya-lab/) led by [Prof. Pavan Ramdya](https://people.epfl.ch/pavan.ramdya)
+Postdoctoral fellow at [EPFL](https://epfl.ch/) in the [Neuroengineering Laboratory](https://www.epfl.ch/labs/ramdya-lab/) led by [Prof. Pavan Ramdya](https://people.epfl.ch/pavan.ramdya).
 
 ## Education
 ### Ph.D. in Neuroscience from Harvard University
