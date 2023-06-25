@@ -1,0 +1,89 @@
+## Basic information
+- Jasper Phelps (he/him)
+- Email
+  - jasper.s.phelps@gmail.com (permanent/personal)
+  - jasper.phelps@epfl.ch (via current job)
+- Current address: Lausanne, Switzerland
+
+## Current employment
+Postdoctoral fellow at [EPFL](https://epfl.ch/) in the [Neuroengineering Laboratory](https://www.epfl.ch/labs/ramdya-lab/) led by [Prof. Pavan Ramdya](https://people.epfl.ch/pavan.ramdya)
+
+## Education
+### Ph.D. in Neuroscience from Harvard University
+- Degree from the Harvard [Program in Neuroscience](https://pinphd.hms.harvard.edu/)
+- Distinction in Computational Neuroscience
+- Thesis: “The Structure of Motor Control Circuits in Adult Drosophila”
+- Thesis advisor: Wei-Chung Allen Lee
+- Relevant coursework:
+  - Probabilistic Modeling for Neural Data
+  - Systems Neuroscience
+  - Cellular Neurophysiology
+  - Molecular and Developmental Neuroscience
+- August 2016 – April 2021
+
+
+### B.A. in Neuroscience and Applied Mathematics from Washington University in St. Louis
+- Cumulative GPA: 3.97 / 4.00
+- Relevant coursework:
+  - Neurophysiology Laboratory
+  - Principles of the Nervous System
+  - Principles in Human Physiology
+  - Biochemistry I and II
+  - Math for the Physical Sciences
+  - Intermediate Statistics
+  - Differential Equations
+  - Engineering and Scientific Computing
+  - Algorithms and Data Structures
+- August 2011 – May 2015
+
+## Peer-reviewed publications
+
+**\*** indicates co-first authorship
+
+- “Functional architecture of neural circuits for leg proprioception in Drosophila”
+  - C. Chen, S. Agrawal, B. Mark, A. Mamiya, A. Sustar, _J. S. Phelps_, W.-C. A. Lee, B. J. Dickson, G. M. Card, J. C. Tuthill
+  - Current Biology (2021)
+  - https://www.cell.com/current-biology/fulltext/S0960-9822(21)01275-6
+- “Reconstruction of motor control circuits in adult Drosophila using automated transmission electron microscopy”
+  - _J. S. Phelps*_, D. G. C. Hildebrand*, B. J. Graham*, A. T. Kuan, L. A. Thomas, T. M. Nguyen, J. Buhmann, A. W. Azevedo, A. Sustar, S. Agrawal, M. Liu, B. L. Shanny, J. Funke, J. C. Tuthill, W.-C. A. Lee
+  - Cell (2021)
+  - https://www.cell.com/cell/fulltext/S0092-8674(20)31683-4
+- "Dense neuronal reconstruction through X-ray holographic nano-tomography"
+  - A. T. Kuan*, _J. S. Phelps*_, L. A. Thomas, T. M. Nguyen, J. Han, C.-L. Chen, A. W. Azevedo, J. C. Tuthill, J. Funke, P. Cloetens, A. Pacureanu, W.-C. A. Lee
+  - Nature Neuroscience (2020)
+  - https://www.nature.com/articles/s41593-020-0704-9
+- “Sensory experience shapes developing synapses through TWEAK-Fn14 cytokine signaling”
+  - L. Cheadle, S. Rivera, _J. S. Phelps_, K. A. Ennis, B. Stevens, L. C. Burkly, W.-C. A. Lee, M. E. Greenberg
+  - Neuron (2020)
+  - https://www.cell.com/neuron/fulltext/S0896-6273(20)30609-7
+
+## Preprints
+
+## Research experience
+### Neuroengineering Lab (2022 – present)
+PI: Prof. Pavan Ramdya. EPFL, Lausanne, Switzerland
+- Studying neuronal dynamics underlying coordination of limb movements in adult Drosophila
+- Supported by postdoctoral fellowships from EMBO, HFSP, and HHWF.
+### High Throughput Electron Microscopy Lab (2016 – 2022)
+PI: Prof. Wei-Chung Allen Lee. Harvard Medical School, Boston, MA
+- Developed X-ray and electron microscopy (EM) techniques for rapidly mapping the structure of
+neural circuits, and applied them to study motor control in adult Drosophila melanogaster.
+- Generated the first connectomic dataset of an adult Drosophila ventral nerve cord, and
+described a monosynaptic reflex arc between the largest-diameter sensory and motor neurons.
+- Performed X-ray imaging of an adult Drosophila leg to study the sensory receptors underlying
+proprioceptive input and the motor neurons, muscles, and tendons underlying motor output.
+### Cellular Quality Control Lab (Summer 2014)
+PI: Prof. Richard Morimoto. Northwestern University, Evanston, IL
+- Generated transgenic C. elegans with improved survivability in intense heat, aiming to
+investigate how heat resistance influences lifespan and resistance to neurodegeneration.
+### Theoretical and Computational Biophysics Group (Summer 2012 & 2013)
+PI: Prof. Klaus Schulten. University of Illinois at Urbana-Champaign, IL
+- Performed molecular dynamics simulations of the protein Synaptotagmin-1, aiming to
+investigate the structural transitions underlying its ability to bend membranes and oligomerize.
+### Network for Computational Nanotechnology (2010 – 2011)
+Advisor: Dr. Nahil Sobh. University of Illinois at Urbana-Champaign, IL
+- Wrote software for data and image analysis in Java, MATLAB, C#, JavaScript, and Tcl.
+### Hormonal Modulation of Neuroplasticity Lab (Summer 2009)
+PI: Prof. Donna Korol. University of Illinois at Urbana-Champaign, IL
+- Assisted in managing rat colony through handling animals, performing ovary-removal
+surgeries, and running maze-learning behavioral tasks.
