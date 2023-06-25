@@ -4,6 +4,7 @@
   - jasper.s.phelps@gmail.com (permanent/personal)
   - jasper.phelps@epfl.ch (via current job)
 - Current address: Lausanne, Switzerland
+- Hometown: Urbana, Illinois, USA
 
 ## Current employment
 Postdoctoral fellow at [EPFL](https://epfl.ch/) in the [Neuroengineering Laboratory](https://www.epfl.ch/labs/ramdya-lab/) led by [Prof. Pavan Ramdya](https://people.epfl.ch/pavan.ramdya).
