@@ -169,3 +169,17 @@ Washington University in St. Louis, MO
 - “Novel ImageJ plugins for quantitative image analysis”
 - J. S. Phelps, J. Jacobs, J. Leigh, N. Sobh, U. Ravioli, G. Popescu
 - University of Illinois at Urbana-Champaign, Illinois, October 2010
+
+## Grants and awards
+- Postdoctoral Fellowship from Helen Hay Whitney Foundation (HHWF) (2024-2026)
+- Postdoctoral Fellowship from Human Frontier Science Program (HFSP) (2023 & 2026-2027)
+- Postdoctoral Fellowship from EMBO (2023)
+- Awarded 4 days of imaging time at The European Synchrotron (2022)
+- Contributor to NIH grant RF1MH117808 to fund my PhD project (2019)
+- Awarded 6 days of imaging time at The European Synchrotron (2018)
+- Travel Grant from the Harvard Brain Science Initiative (2018)
+- Community Resource Award from the Harvard Brain Science Initiative (2018)
+- NSF GRFP Honorable Mention (2018)
+- Awarded 3 days of imaging time at The European Synchrotron (2017)
+- National Merit Scholarship (2011 – 2015)
+- Summer Research Grant from the Chicago Center for Systems Biology (2014)
