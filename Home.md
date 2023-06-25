@@ -117,3 +117,27 @@ surgeries, and running maze-learning behavioral tasks.
 - Molecular dynamics simulations
 - Programming and data analysis in Java, R, and Tcl
 - Rat handling and surgeries
+
+
+## Teaching and mentoring
+
+### Teaching assistant for course “Probabilistic Models for Neural Data” (2020)
+Dept. of Neurobiology, Harvard Medical School, Boston, MA. Instructor: Prof. Jan Drugowitsch.
+- Designed and implemented modeling exercises using Jupyter notebooks.
+- Assisted students with preparing presentations on modeling theory.
+
+### Training and managing research assistants (2019)
+Dept. of Neurobiology, Harvard Medical School, Boston, MA
+- Designed and implemented a group training program for 8 Northeastern University students
+working as full-time research assistants in my PhD thesis lab.
+- Managed 4 such students working full-time on my projects.
+
+### Math fellow for SAGA Education (2015 – 2016)
+Kelvyn Park High School, Chicago, IL
+- Trained in techniques for effective small-group tutoring sessions.
+- Served as a math tutor and role model for 10 high school students at risk of dropping out.
+
+### Math tutor for the Department of Mathematics (2011 – 2015)
+Washington University in St. Louis, MO
+- Organized and led review sessions for groups of 2 to 15 students in 6 different math subjects.
+- Hired as a 1-on-1 math tutor by 4 different students.
